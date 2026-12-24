@@ -1,0 +1,13 @@
+hero.glb
+*.vrm
+*.proj
+*.src
+*.made
+*.sound
+*.places
+*.png
+*.err
+sfx/
+video/
+voice/j?.wav
+__pycache__/
